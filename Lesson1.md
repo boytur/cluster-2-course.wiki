@@ -1,0 +1,4 @@
+- Database and ERD
+- Create database using mySQL workbench 
+- Laravel10 Model, View, Controller
+- Laravel10 authentication and role (login/logout)
