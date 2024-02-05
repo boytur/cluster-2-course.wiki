@@ -1,6 +1,6 @@
 
 <details>
-<summary>Introduction to MVC architecture and Laravel concepts and ORM</summary>
+<summary>Introduction to MVC architecture and Laravel concepts</summary>
 
 # MVC คืออะไร ?
 > แนวคิดของ MVC นั้นจะใช้หลักการของ OOP ซึ่งแบ่งการทำงานหลักๆให้เป็นรูปแบบของ object โดยที่ MVC นั้นกำหนดชื่อ object มาให้เรียบร้อยแล้วตามชื่อเลยก็คือ model view controller ซึ่งมีกติกาคือ การทำงานของทั้ง 3 object นี้จะแยกการทำงานอย่างชัดเจนห้ามก้าวก่ายงานกันเด็ดขาด
