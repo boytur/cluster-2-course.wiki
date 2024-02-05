@@ -1,7 +1,7 @@
 <details>
 <summary>
-#Introduction to MVC architecture and Laravel concepts and ORM
-#### What is MVC ? 
+Introduction to MVC architecture and Laravel concepts and ORM
+- What is MVC ? 
 
 </summary>
 </details>
