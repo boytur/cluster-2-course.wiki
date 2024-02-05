@@ -1,37 +1,17 @@
 <details>
-<summary>
-Introduction to MVC architecture and Laravel concepts and ORM
-- What is MVC ? 
+<summary>เนื้อหา Dropdown 1</summary>
 
-</summary>
+- [ลิงก์ 1](#ลิงก์1)
+- [ลิงก์ 2](#ลิงก์2)
+- [ลิงก์ 3](#ลิงก์3)
+
 </details>
 
 <details>
-<summary>
-Boostrap5 & pure CSS  concept
-</summary>
-</details>
+<summary>เนื้อหา Dropdown 2</summary>
 
-<details>
-<summary>
-Git & github (git branch, git clone, git commit, git push, etc)
-</summary>
-</details>
+- [ลิงก์ A](#ลิงก์A)
+- [ลิงก์ B](#ลิงก์B)
+- [ลิงก์ C](#ลิงก์C)
 
-<details>
-<summary>
-Project overview (งานที่ต้องทำทั้งหมด)
-</summary>
-</details>
-
-<details>
-<summary>
-Creat project using Laravel10
-</summary>
-</details>
-
-<details>
-<summary>
-Clone project
-</summary>
 </details>
