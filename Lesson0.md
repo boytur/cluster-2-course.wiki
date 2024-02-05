@@ -16,6 +16,20 @@ Git & github (git branch, git clone, git commit, git push, etc)
 </summary>
 </details>
 
-- Project overview (งานที่ต้องทำทั้งหมด)
-- Creat project using Laravel10
-- Clone project
+<details>
+<summary>
+Project overview (งานที่ต้องทำทั้งหมด)
+</summary>
+</details>
+
+<details>
+<summary>
+Creat project using Laravel10
+</summary>
+</details>
+
+<details>
+<summary>
+Clone project
+</summary>
+</details>
