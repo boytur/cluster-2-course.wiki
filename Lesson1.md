@@ -1,16 +1,18 @@
-<details>
-<summary>เพิ่มเติมเกี่ยวกับ ORM </summary>
-
+# ORM ? 
 > **Object Relational Mapping** (ORM)  ?
 
-# ตัวอย่างคำสั่ง ORM ของ Laravel
+### สร้างโมเดล
 
 ```
 php  artisan  make:model  User //สร้าง model
 ```
+### ดึงข้อมูลทั้งหมด
+
 ```
 $users  =  User::all(); //ดึงข้อมูลทั้งหมด
 ```
+
+### ดึงข้อมูลด้วย primarykey
 ```
 //หา user ด้วย primary key 
 $user  =  User::find(1);
@@ -19,8 +21,4 @@ $user  =  User::find(1);
 var_dump($user->name);
 ```
 
-```
-composer create-project laravel/laravel basic-crud
-```
 
-</details>
