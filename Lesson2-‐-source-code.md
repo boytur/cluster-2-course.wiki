@@ -158,3 +158,7 @@ php artisan migrate --path=database/migrations/2014_10_12_000000_create_users_ta
 ```
 php artisan migrate --path=database/migrations/2024_02_12_121129_create_todos_table.php
 ```
+- Result
+
+<img src="https://f005.backblazeb2.com/file/posyayee-v2/db.png"/>
+
