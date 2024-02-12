@@ -24,12 +24,3 @@ composer create-project laravel/laravel basic-crud
 ```
 
 </details>
-
-<details>
-<summary>Creat project using Laravel10</summary>
-
-```
-composer create-project laravel/laravel basic-crud
-```
-
-</details>
