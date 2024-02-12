@@ -4,6 +4,7 @@
 > **Object Relational Mapping** (ORM)  ?
 
 # ตัวอย่างคำสั่ง ORM ของ Laravel
+
 ```
 php  artisan  make:model  User //สร้าง model
 ```
