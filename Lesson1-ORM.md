@@ -2,9 +2,9 @@
 > **Object Relational Mapping** (ORM)  ?
 
 # สร้างโมเดล
-
+//สร้าง model
 ```
-php  artisan  make:model  User //สร้าง model
+php  artisan  make:model  User 
 ```
 # ดึงข้อมูลทั้งหมด
 
