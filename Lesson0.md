@@ -117,13 +117,3 @@ class C_title extends Controller
   - สามารถติ๊กเพื่อบอกว่า todo list นี้ทำแล้ว
    
 </details>
-
-
-<details>
-<summary>Creat project using Laravel10</summary>
-
-```
-composer create-project laravel/laravel basic-crud
-```
-
-</details>
