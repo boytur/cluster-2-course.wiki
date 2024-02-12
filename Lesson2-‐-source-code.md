@@ -162,3 +162,16 @@ php artisan migrate --path=database/migrations/2024_02_12_121129_create_todos_ta
 
 <img src="https://f005.backblazeb2.com/file/posyayee-v2/db.png"/>
 
+# 4. Login/Reggister page (UI)
+- สร้าง auth folder มาใน view พร้อม login, register
+
+![auth](https://f005.backblazeb2.com/file/posyayee-v2/auth.png)
+
+- สร้าง controller ของ auth controller 
+
+```
+php artisan make:controller authController
+```
+```
+composer require realrashid/sweet-alert
+```
