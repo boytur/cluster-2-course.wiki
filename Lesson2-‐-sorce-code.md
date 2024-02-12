@@ -153,7 +153,7 @@ return new class extends Migration {
 ```
 php artisan migrate --path=database/migrations/2014_10_12_000000_create_users_table.php
 ```
-- Migrate moel todo
+- Migrate moel Todo
 ```
 php artisan migrate --path=database/migrations/2024_02_12_121129_create_todos_table.php
 ```
