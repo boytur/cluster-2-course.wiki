@@ -1,7 +1,7 @@
 # 1. Database and ERD design
 <img src="https://f005.backblazeb2.com/file/posyayee-v2/toto-list-erd.png" alt="erd"/>
 
-# 2. Install and setup proect
+# 2. Install and setup project
 
 ```
 composer create-project laravel/laravel basic-crud
