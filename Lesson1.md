@@ -17,9 +17,7 @@ $user  =  User::find(1);
 //ลองดั้ม username ออกมาดู
 var_dump($user->name);
 ```
-```
 
-```
 ```
 composer create-project laravel/laravel basic-crud
 ```
