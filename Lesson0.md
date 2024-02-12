@@ -1,4 +1,5 @@
 
+
 <details>
 <summary>Introduction to MVC architecture and Laravel concepts</summary>
 
@@ -86,16 +87,35 @@ class C_title extends Controller
 > Git เป็นเครื่องมือที่ช่วยจัดการเวอร์ชันของโค้ดให้กับเรา โดยจะ**เก็บประวัติว่าไฟล์แต่ละไฟล์ถูกสร้าง/ลบ/แก้ไขโดยใคร เมื่อไหร่ และอย่างไรเอาไว้ทั้งหมด** ทำให้เราสามารถติดตามการเปลี่ยนแปลงของโค้ดได้ตลอด หรือแม้กระทั่งย้อนเวลาโค้ดกลับไปก่อนตอนที่จะพังก็ยังทำได้
 
 ``Git branch ? ``
+
 ``Git clone ? ``
+
 ``Git commit ?``
+
 ``Git push ?``
+
 ``Git merge ?``
 
-- พิเศษใส่ไข่ มาเรียนเรื่อง   ``commit ยังไงให้ best practices`` เพื่อนในทีมไม่งง เราเองก็อ่านง่าย [=> best practices สำหรับ git commit](https://blog.2my.xyz/2021/10/30/git-conventional-commits/)
+- พิเศษใส่ไข่ มาเรียนเรื่อง   ``commit ยังไงให้ best practices`` เพื่อนในทีมไม่งง เราเองก็อ่านง่าย [practices สำหรับ git commit](https://blog.2my.xyz/2021/10/30/git-conventional-commits/)
 </details>
 
 <details>
-<summary>Project overview (งานที่ต้องทำทั้งหมด)</summary>
+<summary>Project overview  & requirement </summary>
+
+# คำอธิบายโปรเจคและขอบเขตงาน
+> พิซซ่าเป็นเด็กนักเรียน SE ที่ต้องการทำเว็บ todo list  เป็นของตัวเองโดยต้องสามารถสมัครใช้งานและจะล็อกอินเพื่อดู todo-list ของตัวเองได้ รวมถึงสามารถ เพิ่ม/ลบ/แก้ไข รายการ todo list  ของตัวเองได้ โดยมีการออกแบบความต้องการหน้าจอคร่าวๆดังนี้
+
+- หน้าหลักเมื่อผู้ใช้ล็อกอินเข้ามา
+	- แสดงข้อความสวัสดีตามด้วยชื่อของผู้ใช้งาน 
+   - มีรายการ to do list ที่ยังไม่ทำเรียงจากวันที่ที่มาใกล้ถึง
+   - มีฟังก์ชันการกรองเพื่อที่จะสามารถเลือกดูรายการ todo list ทั้งหมด/ทำแล้ว/ยังไม่ทำ
+   - มีปุ่มที่สามารถเพิ่มรายการ todo list และกำหนดเวลาได้
+ #### เพิ่มเติมเกี่ยวกับ todo list 
+  - สามารถแก้ไข  todo list ที่มีอยู่แล้ว
+  - สามารถลบ todo list ที่มีอยู่แล้ว
+  - สามารถเพิ่ม todo list ใหม่ง
+  - สามารถติ๊กเพื่อบอกว่า todo list นี้ทำแล้ว
+   
 </details>
 
 
@@ -103,7 +123,7 @@ class C_title extends Controller
 <summary>Creat project using Laravel10</summary>
 
 ```
-composer create-project laravel/laravel basic-crud-lms
+composer create-project laravel/laravel basic-crud
 ```
 
 </details>
